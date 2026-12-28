@@ -1,0 +1,23 @@
+title: Industrial Packaging Resource Hub
+description: Practical guides to polyethylene packaging, shrink films, stretch films, FIBC liners and industrial packaging applications from Super Olefins.
+url: "https://resources.superolefins.com"
+baseurl: ""
+
+markdown: kramdown
+permalink: pretty
+
+collections:
+  resources:
+    output: true
+    permalink: /resources/:name/
+
+defaults:
+  - scope:
+      path: ""
+      type: resources
+    values:
+      layout: resource
+      author: Super Olefins
+
+plugins:
+  - jekyll-sitemap
