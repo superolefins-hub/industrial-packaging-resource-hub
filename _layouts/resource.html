@@ -1,0 +1,120 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>{{ page.title | escape }} | Industrial Packaging Resource Hub</title>
+  <meta name="description" content="{{ page.description | escape }}">
+  <link rel="canonical" href="{{ site.url }}{{ page.url }}">
+  <link rel="stylesheet" href="/assets/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.description | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": {{ page.title | jsonify }},
+    "description": {{ page.description | jsonify }},
+    "author": {
+      "@type": "Organization",
+      "name": "Super Olefins",
+      "url": "https://www.superolefins.com/"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Super Olefins",
+      "url": "https://www.superolefins.com/"
+    },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": {{ page.url | prepend: site.url | jsonify }}
+    }
+  }
+  </script>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">SO</span>
+        <span>
+          <strong>Super Olefins</strong>
+          <small>Industrial Packaging Resource Hub</small>
+        </span>
+      </a>
+
+      <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/#resources">Resources</a>
+        <a href="https://www.superolefins.com/">Company Website</a>
+        <a class="nav-cta" href="https://www.superolefins.com/contact.php">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container article">
+    <p class="eyebrow">Packaging knowledge · Super Olefins</p>
+
+    <h1>{{ page.title }}</h1>
+
+    <p class="intro">{{ page.description }}</p>
+
+    <div class="article-meta">
+      <span>By Super Olefins</span>
+      <span> · </span>
+      <span>Industrial packaging guide</span>
+    </div>
+
+    <div class="article-body">
+      {{ content }}
+    </div>
+
+    <section class="enquiry-panel">
+      <h2>Looking for packaging material for your application?</h2>
+
+      <p>
+        Explore Super Olefins product information or contact the company
+        to discuss your packaging requirements.
+      </p>
+
+      <a class="button"
+         href="https://www.superolefins.com/contact.php">
+         Contact Super Olefins
+      </a>
+
+      <a class="text-link"
+         href="https://www.superolefins.com/products.php">
+         Explore products
+      </a>
+    </section>
+
+    <section class="related">
+      <h2>Explore more packaging resources</h2>
+      <p>
+        <a href="/">Browse all guides in the Industrial Packaging Resource Hub</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <strong>Super Olefins</strong>
+      <p>Industrial Packaging Resource Hub</p>
+      <p>
+        <a href="https://www.superolefins.com/">superolefins.com</a>
+      </p>
+      <small>
+        Published by Super Olefins. Product suitability should be
+        confirmed for each application.
+      </small>
+    </div>
+  </footer>
+</body>
+</html>
