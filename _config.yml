@@ -1,8 +1,14 @@
-
 title: Industrial Packaging Resource Hub
+
 description: Industrial packaging guides and resources by Super Olefins.
 
 url: "https://superolefins-hub.github.io"
+
 baseurl: "/industrial-packaging-resource-hub"
+
+collections:
+  resources:
+    output: true
+    permalink: /resources/:path/
 
 markdown: kramdown
